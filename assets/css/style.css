@@ -1,0 +1,27 @@
+/* Navbar Styling */
+.navbar {
+  background-color: #f8f9fa ;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: #000 ;
+}
+
+.navbar-nav  {
+  margin: 0 15px;
+  font-weight: 500;
+  color: #333 ;
+  transition: color 0.3s ease;
+}
+
+.navbar-nav  {
+  color: #ff6b35 ;
+}
+
+.navbar-nav  {
+  color: #ff6b35 ;
+}
+
